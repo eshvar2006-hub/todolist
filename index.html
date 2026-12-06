@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List</title>
+  <meta name="description" content="A simple to-do list that saves your tasks in the browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>To-Do List</h1>
+      <p class="sub">Your tasks are saved in this browser.</p>
+    </header>
+
+    <section aria-label="Add a task">
+      <div class="add-row">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" type="text" maxlength="120" placeholder="What needs doing?" autocomplete="off">
+        <button id="add-btn" type="button">Add task</button>
+      </div>
+      <p id="message" class="message" role="status"></p>
+    </section>
+
+    <section aria-label="Your tasks">
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty" class="empty">No tasks yet. Add your first one above.</p>
+    </section>
+
+    <footer class="footer">
+      <p id="count" aria-live="polite"></p>
+      <button id="clear-btn" type="button" class="link-btn">Clear completed</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
